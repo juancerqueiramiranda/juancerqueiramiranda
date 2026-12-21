@@ -1,0 +1,23 @@
+# Atualiza o gráfico de linguagens do README toda segunda-feira, ou quando eu mandar rodar.
+name: Linguagens
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/linguagens.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Salvar se mudou
+        run: |
+          git diff --quiet img && exit 0
+          git config user.name "Juan Pablo Cerqueira Miranda"
+          git config user.email "161103012+juancerqueiramiranda@users.noreply.github.com"
+          git commit -am "Porcentagem das linguagens atualizada"
+          git push
