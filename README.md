@@ -10,8 +10,10 @@ Desenvolvedor full stack em formação, de Salvador, Bahia.
 
 <p>
   <a href="https://www.linkedin.com/in/juan-pablo-cerqueira-miranda"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tec/linkedin-escuro.svg"><img src="img/tec/linkedin-claro.svg" height="40" alt="LinkedIn"></picture></a>
-  <a href="mailto:juancerqueiramiranda@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tec/email-escuro.svg"><img src="img/tec/email-claro.svg" height="40" alt="E-mail"></picture></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=juancerqueiramiranda@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tec/email-escuro.svg"><img src="img/tec/email-claro.svg" height="40" alt="E-mail"></picture></a>
 </p>
+
+E-mail: `juancerqueiramiranda@gmail.com`
 
 ## Projetos
 
