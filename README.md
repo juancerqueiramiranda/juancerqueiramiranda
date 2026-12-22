@@ -1,5 +1,7 @@
 <img src="img/letreiro.svg" width="100%" alt="Juan Pablo, escrito num letreiro de LED como os que se ligam a um Arduino">
 
+**Português** | [English](README.en.md)
+
 # Juan Pablo Cerqueira Miranda
 
 Desenvolvedor full stack em formação, de Salvador, Bahia.
